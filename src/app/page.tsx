@@ -4,6 +4,7 @@ import { useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import { useAuth } from '@/hooks/use-supabase-auth';
 import Splash from './splash/page';
+import { HomeScreen } from '@/components/HomeScreen';
 
 export default function RootPage() {
   const { user, loading } = useAuth();
@@ -13,6 +14,7 @@ export default function RootPage() {
     if (!loading) {
       if (user) {
         router.replace('/home');
+      
       } else {
         router.replace('/login');
       }

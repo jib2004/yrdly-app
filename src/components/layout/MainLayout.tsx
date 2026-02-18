@@ -150,7 +150,7 @@ export function MainLayout({ children }: MainLayoutProps) {
                     className="text-white text-xl md:text-2xl leading-tight"
                     style={{ fontFamily: 'var(--font-jersey25), "Jersey 25", sans-serif' }}
                   >
-                    rdly
+                    Yrdly
                   </span>
                 </Link>
 

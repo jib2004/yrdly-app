@@ -36,6 +36,20 @@ const nextConfig = {
   
   // Disable source maps in production for better performance
   productionBrowserSourceMaps: false,
+
+  async headers() {
+    return [
+      {
+        source: '/',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'no-store',
+          },
+        ],
+      },
+    ];
+  },
 };
 
 // Sentry configuration
@@ -56,6 +70,8 @@ const sentryWebpackPluginOptions = {
   org: "yrdly",
   project: "yrdly-app",
 };
+
+
 
 export default withSentryConfig(nextConfig, {
   // For all available options, see:
